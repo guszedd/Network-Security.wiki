@@ -1,4 +1,3 @@
-# Title: How to build a Wiki
 ### Purpose: This is an example file that demonstrates how to build a wiki markdown.
 
 ## Section 1: Why is it important?

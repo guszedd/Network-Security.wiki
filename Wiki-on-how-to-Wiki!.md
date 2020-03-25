@@ -15,7 +15,7 @@ Here are some example formatting items:
 Want to link in a website? Here's a link to [JHU Network Security class repo](https://github.com/jhu-information-security-institute/NwSec/wiki)
 
 Items can be in paragraph form as above or be a part of a list.
-* You can also do basic formatting like making things **bold ** or _italic_
+* You can also do basic formatting like making things **bold** or _italic_
 * Or even add some code! `sudo apt-get install x11apps`
 
 Or a numbered list

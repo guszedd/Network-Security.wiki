@@ -8,4 +8,4 @@
 
 ## Kodi
 * Benefits: Integrated into some Linux operating systems (OSMC) very well
-* Drawbacks: GUI dependency to configure server and client.
+* Drawbacks: GUI dependency to configure server and client. Limited official OS support.

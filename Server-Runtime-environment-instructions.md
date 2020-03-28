@@ -22,7 +22,7 @@ To setup the connection between the applications, navigate through Settings->Ser
 
 <br>
 <p align="center">
-<img width="450" height="400" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
+<img width="450" height="350" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
 </p>
 <br>
 

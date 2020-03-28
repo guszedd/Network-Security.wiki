@@ -1,14 +1,21 @@
 The instructions here setup kodi in the client target (Docker container on Kali).
+Follow the below:
 
-1. Install and setup clean image of Kali.
-2. Install docker.
-3. Build and run a container in the docker.
-4. Setup ssh/x11 dependency in the docker container to setup and run kodi.`$apt-get install openssh-server -y`
-5. Setup repository and install kodi `$ apt-get install kodi -y`
-6.Obtain client IP address using `ifconfig`
-7. ssh into client from a different window.
-`ssh -X root@<Ipofclient>` 
-8. Open kodi `kodi`
-9. Navigate through Videos->Files->Add videos->Browse->UPnP devices->Selecet server (Kodi(Ubuntu))->Ok
-10. View media files from server.
+```
+$ mkdir $HOME/kodi
+$ cd $HOME/kodi
+$ git clone https://github.com/guszedd/Network-Security.git
+$ cd Network-Security/dockerfile_client
+$ sudo docker build --network host --tag kodi_server_img .
+$ sudo docker run -it --name kodi_client --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro --network host kodi_client_img
+```
+
+Then check IP address with `ifconfig` - The container's IP address in this example is `192.168.232.132`.
+
+on the RPI run ` $ ssh -X root@192.168.232.132 `
+the password of root is `toor`
+and then run `$ kodi`
+
+1. Navigate through Videos->Files->Add videos->Browse->UPnP devices->Selecet server (Kodi(Ubuntu))->Ok
+1. View media files from server.
 

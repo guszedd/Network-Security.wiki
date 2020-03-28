@@ -20,9 +20,11 @@ Name the server Kodi by Settings->Services->General->Edit 'device name'. In this
 
 To setup the connection between the applications, navigate through Settings->Services->UPnP/DLNA->Turn on 'Share my libraries'
 
+<br>
 <p align="center">
-<img width="450" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
+<img width="450" height="400" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
 </p>
+<br>
 
 Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file by either copying or mounting to the server->Ok
 
@@ -30,9 +32,11 @@ The 'Set content' window appears-> Select 'This directory contains'-> Choose typ
 
 'The Movie Database' will be automatically selected as scrapper. Select settings-> Turn on 'Enable Fanart','Enable Trailer'(If you require the trailer) and customize accordingly->Ok.
 
+<br>
 <p align="center">
-<img width="450" alt="scrape" src="https://user-images.githubusercontent.com/61943058/77813543-de3e3e00-707f-11ea-9153-d20558e341ae.PNG">
+<img width="450" height="400" alt="scrape" src="https://user-images.githubusercontent.com/61943058/77813543-de3e3e00-707f-11ea-9153-d20558e341ae.PNG">
 </p>
+<br>
 
 Press 'yes' in the next 'change content ' window to scrape content to library.
 

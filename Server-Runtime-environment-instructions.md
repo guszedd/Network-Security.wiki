@@ -1,1 +1,17 @@
-t
+The instructions here setup kodi in the server target (Docker container on Kali).
+Follow the below:
+
+```
+$ mkdir $HOME/kodi
+$ cd $HOME/kodi
+$ git clone https://github.com/guszedd/Network-Security.git
+$ cd Network-Security/dockerfile_server
+$ sudo docker build --network host --tag kodi_server_img .
+$ sudo docker run -it --name kodi_server --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro --network host kodi_server_img
+```
+
+than check ip address with `ifconfig` - this example consider container'sip address is `192.168.232.132`.
+
+on the RPI run ` $ ssh -X root@192.168.232.132 `
+the password of root is `toor`
+and then run `$ kodi`

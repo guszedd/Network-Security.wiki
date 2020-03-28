@@ -16,6 +16,7 @@ on the RPI run ` $ ssh -X root@192.168.232.132 `
 the password of root is `toor`
 and then run `$ kodi`
 
-1. Navigate through Videos->Files->Add videos->Browse->UPnP devices->Selecet server (Kodi(Ubuntu))->Ok
-1. View media files from server.
+Navigate through Videos->Files->Add videos->Browse->UPnP devices->Selecet server (Kodi(Ubuntu))->Ok
+
+Once the server device has been added, the desired media file from the server can be viewed in the client.
 

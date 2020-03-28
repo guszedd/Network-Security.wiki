@@ -23,4 +23,14 @@ To setup the connection between the applications, navigate through Settings->Ser
 <img width="329" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
 
 
-Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file->Ok. This will add the desired file in the server.
+Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file->Ok
+
+The 'Set content' window appears-> Select 'This directory contains'-> Choose type of media file('Movies' in this case)
+
+'The Movie Database' will be automatically selected as scrapper. Select settings-> Turn on 'Enable Fanart','Enable Trailer'(If you require the trailer) and customize accordingly->Ok.
+
+Press 'yes' in the next 'change content ' window to scrape content to library.
+
+Now the desired library and media will be present in the server.
+
+

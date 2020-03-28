@@ -6,7 +6,7 @@ $ mkdir $HOME/kodi
 $ cd $HOME/kodi
 $ git clone https://github.com/guszedd/Network-Security.git
 $ cd Network-Security/dockerfile_client
-$ sudo docker build --network host --tag kodi_server_img .
+$ sudo docker build --network host --tag kodi_client_img .
 $ sudo docker run -it --name kodi_client --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro --network host kodi_client_img
 ```
 

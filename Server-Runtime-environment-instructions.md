@@ -10,8 +10,12 @@ $ sudo docker build --network host --tag kodi_server_img .
 $ sudo docker run -it --name kodi_server --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro --network host kodi_server_img
 ```
 
-than check ip address with `ifconfig` - this example consider container'sip address is `192.168.232.132`.
+Then check IP address with `ifconfig` - The container's IP address in this example is `192.168.232.132`.
 
 on the RPI run ` $ ssh -X root@192.168.232.132 `
 the password of root is `toor`
 and then run `$ kodi`
+
+To setup the connection between the applications, navigate through Settings->Services->UPnP/DLNA->Turn on 'Share my libraries'
+
+Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file->Ok. This will add the desired file in the server.

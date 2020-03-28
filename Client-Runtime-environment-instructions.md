@@ -18,5 +18,7 @@ and then run `$ kodi`
 
 Navigate through Videos->Files->Add videos->Browse->UPnP devices->Selecet server (Kodi(Ubuntu))->Ok
 
+![image](https://user-images.githubusercontent.com/61943058/77812004-cf05c300-7074-11ea-8af3-700cfe061f19.png)
+
 Once the server device has been added, the desired media file from the server can be viewed in the client.
 

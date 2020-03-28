@@ -23,7 +23,7 @@ To setup the connection between the applications, navigate through Settings->Ser
 <img width="329" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
 
 
-Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file->Ok
+Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file by either copying or mounting to the server->Ok
 
 The 'Set content' window appears-> Select 'This directory contains'-> Choose type of media file('Movies' in this case)
 

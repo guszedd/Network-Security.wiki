@@ -29,6 +29,8 @@ The 'Set content' window appears-> Select 'This directory contains'-> Choose typ
 
 'The Movie Database' will be automatically selected as scrapper. Select settings-> Turn on 'Enable Fanart','Enable Trailer'(If you require the trailer) and customize accordingly->Ok.
 
+<img width="376" alt="scrape" src="https://user-images.githubusercontent.com/61943058/77813543-de3e3e00-707f-11ea-9153-d20558e341ae.PNG">
+
 Press 'yes' in the next 'change content ' window to scrape content to library.
 
 Now the desired library and media will be present in the server.

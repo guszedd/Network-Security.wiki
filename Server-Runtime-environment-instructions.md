@@ -16,6 +16,7 @@ on the RPI run ` $ ssh -X root@192.168.232.132 `
 the password of root is `toor`
 and then run `$ kodi`
 
+Name the server Kodi by Settings->Services->General->Edit 'device name'. In this case the name is 'Kodi(Ubuntu)'. 
 To setup the connection between the applications, navigate through Settings->Services->UPnP/DLNA->Turn on 'Share my libraries'
 
 Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file->Ok. This will add the desired file in the server.

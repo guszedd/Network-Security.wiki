@@ -20,4 +20,7 @@ Name the server Kodi by Settings->Services->General->Edit 'device name'. In this
 
 To setup the connection between the applications, navigate through Settings->Services->UPnP/DLNA->Turn on 'Share my libraries'
 
+<img width="329" alt="server" src="https://user-images.githubusercontent.com/61943058/77812150-d4174200-7075-11ea-9497-6e31765b4404.PNG">
+
+
 Now add files by navigating through Videos->Files->Add videos->Browse->C:\->Select required media file->Ok. This will add the desired file in the server.
